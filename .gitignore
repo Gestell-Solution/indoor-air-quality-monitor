@@ -1,0 +1,53 @@
+# ---- ESP-IDF build output ----
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+*.bin
+*.elf
+*.map
+
+# ---- Secrets (never commit real credentials) ----
+# Pin and tunable headers in the config component ARE committed.
+secrets.h
+**/secrets.h
+*.secrets
+.env
+.env.*
+!.env.example
+
+# ---- Host-side unit tests (Unity on PC) ----
+firmware/Test/unit/build/
+firmware/Test/**/*.o
+firmware/Test/**/*.out
+firmware/Test/**/*.exe
+
+# ---- Dashboard ----
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.cache/
+
+# ---- Python helpers ----
+__pycache__/
+*.pyc
+.venv/
+
+# ---- Logs and captures ----
+*.log
+*.pcap
+
+# ---- Editors and IDEs ----
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---- Exported measurement data ----
+*.csv
+!docs/**/*.csv
